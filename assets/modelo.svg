@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="NOME DO PROJETO">
+<!-- MOLDE: copie este arquivo, mude o nome dele e troque os textos em MAIUSCULAS.
+     Cor por área: SAP #4da3ff | Full Stack #52d08a | IA #ffb454 (troque nas 3 linhas com #52d08a) -->
+<style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}</style>
+<rect x="1" y="1" width="578" height="218" rx="14" fill="#0b1a36" stroke="#22406f"/>
+<text x="30" y="46" font-size="16" font-weight="700" fill="#52d08a">AREA</text>
+<text x="30" y="86" font-size="29" font-weight="800" fill="#fff">NOME DO PROJETO</text>
+<text x="30" y="122" font-size="18" fill="#c3d2ee">O QUE ELE FAZ, ATE 45 LETRAS POR LINHA</text>
+<text x="30" y="147" font-size="18" fill="#c3d2ee">SEGUNDA LINHA, SE PRECISAR</text>
+<text x="30" y="191" font-size="16" font-weight="600" fill="#52d08a">TECNOLOGIA  ·  TECNOLOGIA  ·  TECNOLOGIA</text>
+<path d="M530 38h16v16M546 38l-18 18" fill="none" stroke="#52d08a" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" role="img" aria-label="TCC: gestão de ocorrências hospitalares com IA"><style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}</style>
+<rect x="1" y="1" width="1198" height="228" rx="16" fill="#0b1a36" stroke="#22406f"/>
+<text x="40" y="50" font-size="17" font-weight="700" fill="#ffb454">TCC na UPE, em dupla</text>
+<text x="40" y="94" font-size="33" font-weight="800" fill="#fff">Gestão de ocorrências hospitalares com IA</text>
+<text x="40" y="132" font-size="19" fill="#c3d2ee">Sistema web pensado para o Complexo Hospitalar da UPE. A pessoa registra a ocorrência sem login,</text>
+<text x="40" y="159" font-size="19" fill="#c3d2ee">a IA sugere a categoria e a equipe do hospital revisa e acompanha.</text>
+<text x="40" y="201" font-size="17" font-weight="600" fill="#ffb454">Java  ·  Spring Boot  ·  React  ·  PostgreSQL  ·  Python  ·  FastAPI  ·  LLM  ·  Docker</text>
+</svg>

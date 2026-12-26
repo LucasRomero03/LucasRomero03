@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" role="img" aria-label="Evasão acadêmica: Rede neural que estima o risco de evasão, com painéis para professor e coordenador."><style>text{font-family:"Segoe UI",Ubuntu,Helvetica,Arial,sans-serif}</style>
+<rect x="1" y="1" width="578" height="218" rx="14" fill="#0b1a36" stroke="#22406f"/>
+<text x="30" y="46" font-size="16" font-weight="700" fill="#ffb454">Machine Learning, em equipe</text>
+<text x="30" y="86" font-size="29" font-weight="800" fill="#fff">Evasão acadêmica</text>
+<text x="30" y="122" font-size="18" fill="#c3d2ee">Rede neural que estima o risco de evasão,</text><text x="30" y="147" font-size="18" fill="#c3d2ee">com painéis para professor e coordenador.</text>
+<text x="30" y="191" font-size="16" font-weight="600" fill="#ffb454">Python  ·  scikit-learn  ·  Streamlit</text>
+<path d="M530 38h16v16M546 38l-18 18" fill="none" stroke="#ffb454" stroke-width="2.5"/></svg>
