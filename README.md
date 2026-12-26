@@ -1,56 +1,68 @@
-<h1 align="center"> Olá! Me chamo Lucas Romero. Bem vindo ao meu perfil! 😎</h1>
+<img src="assets/capa.svg" width="100%" alt="Lucas Romero, Engenheiro de Software: SAP, Full Stack e IA">
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-romero-241859186/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:lucasromeroec@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
 
+Comecei no suporte, resolvendo problema com o evento acontecendo. Hoje desenvolvo e integro sistemas na Accenture, e crio projetos com Java, React e IA. Gosto de acompanhar a solução inteira: entender quem usa, construir, colocar para funcionar e cuidar depois.
 
+## O que eu faço
 
+<table>
+<tr>
+<td width="33%" valign="top">
 
+### 🔷 SAP
+**SAP ABAP**: relatórios, classes, módulos de função e serviços OData, em ECC e S/4HANA, incluindo a migração entre eles.
 
+`OData` `Classes` `Reports` `ECC` `S/4HANA` `Migração`
 
-- 📚 Aluno de Engenharia da Computação pela Escola Politécnica da Universidade de Pernambuco.
-- 🔭 Engenheiro de software na Accenture.
-- 🌱 Estou me desenvolvendo no mundo SAP.
-- 🕹️ Amo jogar video games,praticar esportes e claro me aventurar no mundo dos códigos.
-- 🌌 Tenho o sonho de viajar o mundo e conhecer as diversas culturas nele presente.
+**SAP BTP**: integrações com sistemas externos, criadas do zero no CPI.
 
+`CPI` `CAP` `HANA` `Groovy`
 
-<h2>📈 Estatísticas </h2>
+</td>
+<td width="33%" valign="top">
 
-<div>
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=LucasRomero03&show_icons=true&theme=dark">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasRomero03&layout=compact&theme=dark">
-</div>
+### 🟢 Full Stack
+APIs em Java com Spring Boot, telas em React e sistemas rodando em containers na AWS.
 
-<h2>🎲 Linguagens</h2>
+<img src="https://skillicons.dev/icons?i=java,spring,react,ts,tailwind,postgres,docker,aws&perline=4" alt="Java, Spring, React, TypeScript, Tailwind, PostgreSQL, Docker e AWS">
 
-<div>
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
-  <img align="center" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-  <img align="center" height="30" width="40"  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" />
-  <img align="right" height="120" width="160" src="https://media.giphy.com/media/d9QiBcfzg64Io/giphy.gif"/>
-  <img align="right" height="120" width="160" src="https://media.giphy.com/media/fwzWJPb0fgZ5Vhfi2o/giphy.gif" />
+</td>
+<td width="33%" valign="top">
 
-</div>
+### 🟠 IA
+Serviços com LLMs, times de agentes que planejam, programam e revisam, e avaliação de modelos.
 
+<img src="https://skillicons.dev/icons?i=python,fastapi,sklearn,linux&perline=4" alt="Python, FastAPI, scikit-learn e Linux">
 
-<br>
-<br>
-<br>
+</td>
+</tr>
+</table>
 
+## TCC
 
+<img src="assets/tcc.svg" width="100%" alt="TCC: sistema de gestão de ocorrências hospitalares com IA">
 
+## Projetos
 
+<!-- Projeto novo: copie assets/modelo.svg, troque os textos e repita uma linha <a> abaixo com o link e o nome do arquivo. -->
 
+<p align="center">
+  <a href="https://github.com/LucasRomero03/segundo-cerebro-molde"><img src="assets/segundo-cerebro.svg" width="49%" alt="Segundo cérebro: memória para agentes de IA"></a>
+  <a href="https://github.com/LucasRomero03/App_EvasaoAcademica"><img src="assets/evasao.svg" width="49%" alt="Evasão acadêmica: rede neural com scikit-learn"></a>
+  <a href="https://github.com/LucasRomero03/E-commerceApi"><img src="assets/ecommerce.svg" width="49%" alt="E-commerce API em Java e Spring Boot"></a>
+  <a href="https://github.com/LucasRomero03/Tarefas-api"><img src="assets/tarefas.svg" width="49%" alt="Tarefas API em Java e Spring Boot"></a>
+</p>
 
+## Trajetória
 
-<h2>🔎 Redes de Contato</h2>
+| Quando | Onde | O que fiz |
+|---|---|---|
+| Desde jul/2025 | **Accenture** | Desenvolvimento, integração e sustentação de sistemas SAP |
+| Dez/2024 a jun/2025 | **SEAP, Governo de Pernambuco** | Comecei no suporte de TI e passei para o desenvolvimento: sistema de chamados, automação em Python, SQL e Power BI |
+| Jun/2021 a dez/2023 | **Federação Jiu-Jitsu Pernambucana** | Suporte de TI e operação do sistema nas competições |
 
-<div>
-  <a href="https://www.linkedin.com/in/lucas-romero-241859186/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  <a href="mailto:lucasromeroec@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/lucasromeroc_/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  
-</div>
-
+<p align="center">🎮 Nas horas vagas: videogame, esportes e planos de viajar o mundo.</p>
